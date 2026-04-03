@@ -3,3 +3,12 @@
 resolver = "3"
 
 members = ["crates/*"]
+
+[workspace.dependencies]
+tokio = { version = "1.50.0", features = ["rt-multi-thread", "macros"] }
+reqwest = "0.13.2"
+anyhow = "1.0.102"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = { version = "1.0.149" }
+serde_qs = "1.1.0"
+dotenvy = "0.15.7"
